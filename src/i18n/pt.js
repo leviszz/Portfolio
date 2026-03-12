@@ -17,6 +17,13 @@ const pt = {
     title: "Projetos",
     note:
       "Obs: Os ícones presentes no canto inferior de cada projeto representam as principais tecnologias utilizadas em seu desenvolvimento.",
+
+    project1Title: "Freelance - V-BOSS Racker Ultra - (2026)",
+
+    project1Description1: "Projeto freelance de desenvolvimento de uma plataforma de análise de mercado cripto para alunos de um curso de economia",
+
+    project1Description2: "A ferramenta possui banco de dados integrado, além de uma API própria para fornecer dados de mercado em tempo real, permitindo aos usuários acompanhar as tendências e tomar decisões informadas sobre seus investimentos em criptomoedas.",
+
     projectTitle:
       "Redesign do Site do Alistamento Militar Brasileiro - (2025)",
     projectDescription1:

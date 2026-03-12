@@ -17,6 +17,14 @@ const en = {
     title: "Projects",
     note:
       "Note: The icons displayed at the bottom of each project represent the main technologies used in its development.",
+
+      project1Title: "Freelance - V-BOSS Racker Ultra - (2026)",
+
+    project1Description1: "Freelance project developing a crypto market analysis platform for students of an economics course",
+
+project1Description2: "The tool features an integrated database and a custom API to provide real-time market data, allowing users to track trends and make informed decisions about their cryptocurrency investments.",
+    
+    
     projectTitle:
       "Redesign of the Brazilian Military Enlistment Website - (2025)",
     projectDescription1:
