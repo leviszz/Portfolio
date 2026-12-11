@@ -20,6 +20,7 @@ function Hero({lang, setLang, t}) {
                         active:scale-[0.98] mt-3
                         ">{t.hero.ctaProjects}
                 </a>
+                <a href="/resume-levi.pdf" download className="border border-black dark:border-white dark:text-white dark:hover:text-black dark:hover:bg-white px-6 py-2 rounded-full text-sm hover:bg-black hover:text-white transition mt-3">{t.hero.ctaCV}</a>
                 
             </div>
         </div>

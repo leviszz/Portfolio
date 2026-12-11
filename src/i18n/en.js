@@ -11,6 +11,7 @@ const en = {
       "Building APIs and real-time applications with Java and Spring Boot",
     ctaContact: "Get in touch",
     ctaProjects: "View Projects",
+    ctaCV: "Download CV",
   },
 
   projects: {

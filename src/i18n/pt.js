@@ -11,6 +11,7 @@ const pt = {
       "Criando APIs e aplicações em tempo real com Java e Spring Boot",
     ctaContact: "Entre em contato",
     ctaProjects: "Ver Projetos",
+    ctaCV: "Baixar Currículo",
   },
 
   projects: {
