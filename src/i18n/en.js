@@ -67,6 +67,8 @@ const en = {
     title: "Contact",
     text:
       "If you would like to talk about opportunities, projects, or have any questions, feel free to get in touch.",
+    copyEmail: "Click to copy",
+    copied: "Copied!",
   },
 };
 

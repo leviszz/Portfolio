@@ -130,57 +130,6 @@ function Projects({ t }) {
         </div>
       </div>
 
-      {/* Projeto 2 - Redesing do site do Alistamento Militar Brasileiro*/}
-      <div
-        id="Projeto 1"
-        className=" relative flex flex-col h-full mt-10
-                 bg-white
-                rounded-2xl
-                dark:bg-slate-950
-                pt-4 pb-4 px-10
-                shadow-md
-                hover:shadow-xl
-                transition
-                max-w-6x1
-                 
-                "
-      >
-        <h3 className="text-xl font-normal mb-1 pb-3 mt-3 border-b border-gray-100 dark:text-slate-300 dark:border-gray-900 leading-snug ">
-          {t.projects.projectTitle}
-        </h3>
-
-        <p className=" mt-3 max-w-3xl text-gray-600 leading-relaxed dark:text-slate-300">
-          {t.projects.projectDescription1}
-        </p>
-        <p className="max-w-3xl mt-3 text-gray-600 leading-relaxed dark:text-slate-300">
-          {t.projects.projectDescription2}
-        </p>
-        <div className="mt-auto pt-10 flex flex-wrap justify-between items-center gap-4 sm:items-end">
-          <div className="flex gap-4 text-gray-500 hover:text-black transition-colors">
-            <a
-              href="https://github.com/thiagosilva-git/Atividades-Facens"
-              className="flex flex-col items-center text-gray-500 hover:text-black transition dark:hover:text-white"
-            >
-              <GithubIcon className="w-6 h-6" />
-              <span className="text-xs mt-1">GitHub</span>
-            </a>
-
-            <a
-              href="https://atividades-facens.vercel.app/index.html"
-              className="flex flex-col items-center text-gray-500 hover:text-black transition dark:hover:text-white"
-            >
-              <SiteIcon className="w-6 h-6" />
-              <span className="text-xs mt-1">Demo</span>
-            </a>
-          </div>
-
-          <div className="flex gap-2">
-            <HTMLIcon className="w-6 h-6 text-[#E34F26] opacity-80 hover:opacity-100 transition" />
-            <JSIcon className="w-6 h-6 text-[#F7DF1E] opacity-80 hover:opacity-100 transition" />
-            <CssIcon className="w-6 h-6 text-[#663399] opacity-80 hover:opacity-100 transition" />
-          </div>
-        </div>
-      </div>
 
       {/* Projeto 3 - Task Manager*/}
       <div

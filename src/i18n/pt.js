@@ -66,6 +66,8 @@ const pt = {
     title: "Contato",
     text:
       "Se você quiser conversar sobre oportunidades, projetos ou tirar alguma dúvida, fique à vontade para entrar em contato.",
+    copyEmail: "Clique para copiar",
+    copied: "Copiado!",
   },
 };
 
