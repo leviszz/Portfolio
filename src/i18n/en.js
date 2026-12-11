@@ -52,15 +52,19 @@ const en = {
   about: {
     title: "About Me",
     intro:
-      "I am a software developer focused on backend development with Java, building APIs and the logic behind real applications.",
+      "I am a brazilian software developer based in Ireland, focused on backend development with Java, building APIs and the logic behind real applications.",
     text1:
       "I work mainly with Java and Spring Boot, and I also use Python, Node.js, PostgreSQL and React to build complete applications, from the server to the screen.",
     text2:
       "I have delivered a freelance project for a real client and built full-stack apps, and I am currently developing a real-time multiplayer game server. I am looking for opportunities to grow as a software developer and contribute to real-world products.",
-    certifications: "Certifications",
-    cert1: "• HTML & CSS: Classes, Positioning, and Flexbox - Alura (2023)",
-    cert2: "• HTML & CSS: File Structure and Tags - Alura (2023)",
-    cert3: "• Loops and Lists with JavaScript - Alura (2023)",
+    education: "Education",
+    university: "Maynooth University",
+    course: "Computer Science · Expected graduation in May 2030",
+    location: "Maynooth, Ireland",
+    languages: "Languages",
+    lang1: "Portuguese · Native",
+    lang2: "English · Advanced",
+    lang3: "Spanish · Intermediate",
   },
 
   contact: {

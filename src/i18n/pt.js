@@ -51,15 +51,19 @@ const pt = {
   about: {
     title: "Sobre Mim",
     intro:
-      "Sou desenvolvedor de software com foco em backend e Java, construindo APIs e a lógica por trás de aplicações reais.",
+      "Sou desenvolvedor de software brasileiro baseado na Irlanda, com foco em backend e Java, construindo APIs e a lógica por trás de aplicações reais.",
     text1:
       "Trabalho com Java e Spring Boot, além de utilizar Python, Node.js, PostgreSQL e React para construir aplicações completas, do servidor à interface.",
     text2:
       "Já entreguei um projeto freelance para um cliente real e desenvolvi aplicações full-stack, e atualmente estou construindo um servidor de jogo multiplayer em tempo real. Busco oportunidades para crescer como desenvolvedor de software e contribuir com produtos reais.",
-    certifications: "Certificações",
-    cert1: "• HTML & CSS: Classes, Posicionamento e Flexbox - Alura (2023)",
-    cert2: "• HTML & CSS: Estrutura de Arquivos e Tags - Alura (2023)",
-    cert3: "• Laços e Listas com JavaScript - Alura (2023)",
+    education: "Formação",
+    university: "Universidade de Maynooth",
+    course: "Ciência da Computação · Conclusão prevista em Maio 2030",
+    location: "Maynooth, Irlanda",
+    languages: "Idiomas",
+    lang1: "Português · Nativo",
+    lang2: "Inglês · Avançado",
+    lang3: "Espanhol · Intermediário",
   },
 
   contact: {

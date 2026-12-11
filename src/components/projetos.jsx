@@ -131,7 +131,7 @@ function Projects({ t }) {
       </div>
 
 
-      {/* Projeto 3 - Task Manager*/}
+      {/* Projeto 2 - Task Manager*/}
       <div
         id="Projeto 1"
         className=" relative flex flex-col h-full mt-10
