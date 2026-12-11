@@ -97,7 +97,7 @@ function Projects({ t }) {
         <p className="max-w-3xl mt-3 text-gray-600 leading-relaxed dark:text-slate-300">
           {t.projects.project1Description2}
         </p>
-        <div className="mt-auto pt-10 flex justify-between items-center sm:items-end">
+        <div className="mt-auto pt-10 flex flex-wrap justify-between items-center gap-4 sm:items-end">
           <div className="flex gap-4 text-gray-500 hover:text-black transition-colors">
             <a
               href="https://github.com/leviszz/racker-frontend"
@@ -155,7 +155,7 @@ function Projects({ t }) {
         <p className="max-w-3xl mt-3 text-gray-600 leading-relaxed dark:text-slate-300">
           {t.projects.projectDescription2}
         </p>
-        <div className="mt-auto pt-10 flex justify-between items-center sm:items-end">
+        <div className="mt-auto pt-10 flex flex-wrap justify-between items-center gap-4 sm:items-end">
           <div className="flex gap-4 text-gray-500 hover:text-black transition-colors">
             <a
               href="https://github.com/thiagosilva-git/Atividades-Facens"
@@ -207,7 +207,7 @@ function Projects({ t }) {
         <p className="max-w-3xl mt-3 text-gray-600 leading-relaxed dark:text-slate-300">
           {t.projects.project2Description2}
         </p>
-        <div className="mt-auto pt-10 flex justify-between items-center sm:items-end">
+        <div className="mt-auto pt-10 flex flex-wrap justify-between items-center gap-4 sm:items-end">
           <div className="flex gap-4 text-gray-500 hover:text-black transition-colors">
             <a
               href="https://github.com/leviszz/Task-Manager"
