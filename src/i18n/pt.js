@@ -6,9 +6,9 @@ const pt = {
   },
 
   hero: {
-    title: "Desenvolvedor Frontend",
+    title: "Desenvolvedor de Software",
     subtitle:
-      "Criando interfaces modernas e responsivas com React e Tailwind",
+      "Criando APIs e aplicações em tempo real com Java e Spring Boot",
     ctaContact: "Entre em contato",
     ctaProjects: "Ver Projetos",
   },
@@ -22,7 +22,12 @@ const pt = {
 
     project1Description1: "Projeto freelance de desenvolvimento de uma plataforma de análise de mercado cripto para alunos de um curso de economia",
 
-    project1Description2: "A ferramenta possui banco de dados integrado, além de uma API própria para fornecer dados de mercado em tempo real, permitindo aos usuários acompanhar as tendências e tomar decisões informadas sobre seus investimentos em criptomoedas.",
+    project1Description2: "A ferramenta possui banco de dados integrado e uma API própria para fornecer dados de mercado em tempo real. A plataforma não está mais no ar porque a empresa do cliente encerrou as atividades, mas você pode vê-la funcionando no vídeo abaixo.",
+
+    forcaTitle: "Forca Multiplayer - (2026)",
+    forcaStatus: "Em andamento",
+    forcaDescription1: "Jogo da forca multiplayer em tempo real para até 6 jogadores, com salas, dono da sala, turnos, pontuação e ranking.",
+    forcaDescription2: "Todas as regras do jogo rodam num servidor Java, que valida cada jogada para ninguém trapacear. Próximos passos: jogar online com WebSockets e uma interface em React.",
 
     projectTitle:
       "Redesign do Site do Alistamento Militar Brasileiro - (2025)",
@@ -45,11 +50,11 @@ const pt = {
   about: {
     title: "Sobre Mim",
     intro:
-      "Sou desenvolvedor front-end em início de carreira, focado em criar interfaces modernas, responsivas e acessíveis.",
+      "Sou desenvolvedor de software com foco em backend e Java, construindo APIs e a lógica por trás de aplicações reais.",
     text1:
-      "Trabalho com HTML, CSS, JavaScript, React e Tailwind, sempre buscando transformar ideias em experiências digitais funcionais e bem projetadas.",
+      "Trabalho com Java e Spring Boot, além de utilizar Python, Node.js, PostgreSQL e React para construir aplicações completas, do servidor à interface.",
     text2:
-      "Tenho experiência com projetos acadêmicos e pessoais, e estou em constante aprendizado para evoluir tecnicamente e acompanhar as tendências do mercado. Busco oportunidades para crescer como desenvolvedor e contribuir com soluções de qualidade.",
+      "Já entreguei um projeto freelance para um cliente real e desenvolvi aplicações full-stack, e atualmente estou construindo um servidor de jogo multiplayer em tempo real. Busco oportunidades para crescer como desenvolvedor de software e contribuir com produtos reais.",
     certifications: "Certificações",
     cert1: "• HTML & CSS: Classes, Posicionamento e Flexbox - Alura (2023)",
     cert2: "• HTML & CSS: Estrutura de Arquivos e Tags - Alura (2023)",

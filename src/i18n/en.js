@@ -6,9 +6,9 @@ const en = {
   },
 
   hero: {
-    title: "Frontend Developer",
+    title: "Software Developer",
     subtitle:
-      "Building modern and responsive interfaces with React and Tailwind",
+      "Building APIs and real-time applications with Java and Spring Boot",
     ctaContact: "Get in touch",
     ctaProjects: "View Projects",
   },
@@ -22,7 +22,12 @@ const en = {
 
     project1Description1: "Freelance project developing a crypto market analysis platform for students of an economics course",
 
-project1Description2: "The tool features an integrated database and a custom API to provide real-time market data, allowing users to track trends and make informed decisions about their cryptocurrency investments.",
+    project1Description2:"The tool features an integrated database and a custom API to provide real-time market data. The platform is no longer online because the client's company has closed, but you can watch it running in the video below.",
+
+    forcaTitle: "Multiplayer Hangman - (2026)",
+    forcaStatus: "In progress",
+    forcaDescription1: "Real-time multiplayer hangman game for up to 6 players, with rooms, an owner, turns, scoring and a ranking.",
+    forcaDescription2: "All the game rules run on a Java server, which validates every move so nobody can cheat. Next steps: playing online with WebSockets and a React interface.",
     
     
     projectTitle:
@@ -46,11 +51,11 @@ project1Description2: "The tool features an integrated database and a custom API
   about: {
     title: "About Me",
     intro:
-      "I am a junior front-end developer focused on building modern, responsive, and accessible interfaces.",
+      "I am a software developer focused on backend development with Java, building APIs and the logic behind real applications.",
     text1:
-      "I work with HTML, CSS, JavaScript, React, and Tailwind, always aiming to turn ideas into functional and well-designed digital experiences.",
+      "I work mainly with Java and Spring Boot, and I also use Python, Node.js, PostgreSQL and React to build complete applications, from the server to the screen.",
     text2:
-      "I have experience with academic and personal projects and I am constantly learning to improve my technical skills and keep up with market trends. I am seeking opportunities to grow as a developer and contribute with high-quality solutions.",
+      "I have delivered a freelance project for a real client and built full-stack apps, and I am currently developing a real-time multiplayer game server. I am looking for opportunities to grow as a software developer and contribute to real-world products.",
     certifications: "Certifications",
     cert1: "• HTML & CSS: Classes, Positioning, and Flexbox - Alura (2023)",
     cert2: "• HTML & CSS: File Structure and Tags - Alura (2023)",
