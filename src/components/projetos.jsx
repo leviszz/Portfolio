@@ -18,7 +18,7 @@ function Projects({ t }) {
   return (
     <section
       id="projects"
-      className="min-h-screen bg-gray-200 dark:bg-slate-900 px-6 py-10"
+      className="min-h-screen bg-gray-200  dark:bg-slate-900 px-6 py-10"
     >
       <h1 className="text-4xl font-light text-center mb-5 dark:text-slate-300 ">
         {t.projects.title}
@@ -41,10 +41,10 @@ function Projects({ t }) {
           </span>
         </div>
 
-        <p className="mt-3 max-w-3xl text-gray-600 leading-relaxed dark:text-slate-300">
+        <p className="mt-3  text-gray-600 leading-relaxed dark:text-slate-300">
           {t.projects.forcaDescription1}
         </p>
-        <p className="max-w-3xl mt-3 text-gray-600 leading-relaxed dark:text-slate-300">
+        <p className=" mt-3 text-gray-600 leading-relaxed dark:text-slate-300">
           {t.projects.forcaDescription2}
         </p>
 

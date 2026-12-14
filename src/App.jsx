@@ -36,7 +36,7 @@ function App() {
       </main>
       <section
         id="projects"
-        className=" pt-16 w-full max-w-7xl bg-gray-200 dark:bg-slate-900 flex items-center justify-center border-t border-gray-300 dark:border-slate-800"
+        className=" pt-16 w-full bg-gray-200 dark:bg-slate-900 flex items-center justify-center border-t border-gray-300 dark:border-slate-800"
       >
         <Projects lang={lang} setLang={setLang} t={t} />
       </section>
