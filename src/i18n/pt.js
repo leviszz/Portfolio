@@ -26,9 +26,8 @@ const pt = {
     project1Description2: "A ferramenta possui banco de dados integrado e uma API própria para fornecer dados de mercado em tempo real. A plataforma não está mais no ar porque a empresa do cliente encerrou as atividades, mas você pode vê-la funcionando no vídeo abaixo.",
 
     forcaTitle: "Forca Multiplayer - (2026)",
-    forcaStatus: "Em andamento",
-    forcaDescription1: "Jogo da forca multiplayer em tempo real para até 6 jogadores, com salas, dono da sala, turnos, pontuação e ranking.",
-    forcaDescription2: "Todas as regras do jogo rodam num servidor Java, que valida cada jogada para ninguém trapacear. Próximos passos: jogar online com WebSockets e uma interface em React.",
+    forcaDescription1: "Jogo da forca multiplayer para 2 a 6 jogadores, com salas, turnos, pontuação e ranking final. A v1.0 (terminal) está completa: todas as regras rodam num motor em Java puro, com validação de entrada e tratamento de empate.",
+    forcaDescription2: "Agora evoluindo para a v2.0: partidas online com Spring Boot, WebSockets e interface em React.",
 
     projectTitle:
       "Redesign do Site do Alistamento Militar Brasileiro - (2025)",

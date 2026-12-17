@@ -26,9 +26,8 @@ const en = {
     project1Description2:"The tool features an integrated database and a custom API to provide real-time market data. The platform is no longer online because the client's company has closed, but you can watch it running in the video below.",
 
     forcaTitle: "Multiplayer Hangman - (2026)",
-    forcaStatus: "In progress",
-    forcaDescription1: "Real-time multiplayer hangman game for up to 6 players, with rooms, an owner, turns, scoring and a ranking.",
-    forcaDescription2: "All the game rules run on a Java server, which validates every move so nobody can cheat. Next steps: playing online with WebSockets and a React interface.",
+    forcaDescription1: "Multiplayer hangman for 2–6 players, with rooms, turns, scoring and a final ranking. v1.0 (terminal) is complete: all the game rules run on a pure-Java engine with input validation and tie handling.",
+    forcaDescription2: "Now evolving to v2.0: online play with Spring Boot, WebSockets and a React interface.",
     
     
     projectTitle:

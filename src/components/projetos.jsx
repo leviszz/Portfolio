@@ -36,9 +36,6 @@ function Projects({ t }) {
           <h3 className="text-xl font-normal leading-snug dark:text-slate-300">
             {t.projects.forcaTitle}
           </h3>
-          <span className="text-xs font-semibold px-3 py-1 rounded-full bg-amber-100 text-amber-800 dark:bg-amber-900 dark:text-amber-200">
-            {t.projects.forcaStatus}
-          </span>
         </div>
 
         <p className="mt-3  text-gray-600 leading-relaxed dark:text-slate-300">
@@ -59,6 +56,7 @@ function Projects({ t }) {
               <GithubIcon className="w-6 h-6" />
               <span className="text-xs mt-1">GitHub</span>
             </a>
+            
           </div>
 
           <div className="flex flex-wrap gap-2">
@@ -108,7 +106,7 @@ function Projects({ t }) {
             </a>
 
             <a
-              href="https://youtu.be/N5i_WU2ArzE"
+              target="_blank" rel="noopener noreferrer" href="https://youtu.be/N5i_WU2ArzE"
               className="flex flex-col items-center text-gray-500 hover:text-black transition dark:hover:text-white"
             >
               <SiteIcon className="w-6 h-6" />
